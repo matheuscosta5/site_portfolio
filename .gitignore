@@ -1,0 +1,17 @@
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Arquivos Temporários
+*.log
+*.tmp
+
+# Variáveis de Ambiente
+.env
+.env.*
+!.env.example
