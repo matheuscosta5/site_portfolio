@@ -1,0 +1,80 @@
+
+/* =========================================
+   1. VARIÁVEIS GLOBAIS
+========================================= */
+
+:root {
+    --color-background: #101112;
+    --color-surface: #191b1d;
+    --color-text: #f2f2ef;
+    --color-text-muted: #92969a;
+    --color-accent: #c5a46d;
+
+    --font-primary: Arial, sans-serif;
+
+    --container-width: 1200px;
+}
+
+
+/* =========================================
+   2. RESET CSS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   3. CONFIGURAÇÕES GERAIS
+========================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-primary);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+
+/* =========================================
+   4. NAVEGAÇÃO
+========================================= */
+
+header {
+    width: 100%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+nav {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 24px 32px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 32px;
+
+    list-style: none;
+}
+
+nav a {
+    color: var(--color-text-muted);
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--color-accent);
+}
