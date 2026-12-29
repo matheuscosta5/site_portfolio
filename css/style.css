@@ -250,3 +250,120 @@ nav a:hover {
     border-bottom: none;
 
 }
+
+/* =========================================
+   7. PROJECTS SECTION
+========================================= */
+
+#projects {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 100px 32px;
+}
+
+.projects-content {
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+}
+
+.projects-heading {
+    max-width: 700px;
+}
+
+.projects-heading h2 {
+    margin-bottom: 24px;
+
+    color: var(--color-text);
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+}
+
+.projects-heading p {
+    max-width: 600px;
+
+    color: var(--color-text-muted);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.project-card {
+    min-height: 340px;
+    padding: 32px;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: var(--color-surface);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    transition: border-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.project-card:hover {
+    border-color: var(--color-accent);
+    transform: translateY(-5px);
+}
+
+.project-number {
+    margin-bottom: 28px;
+
+    color: var(--color-accent);
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+}
+
+.project-card h3 {
+    margin-bottom: 16px;
+
+    color: var(--color-text);
+    font-size: 1.5rem;
+}
+
+.project-card p {
+    margin-bottom: 24px;
+
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.project-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin-bottom: 28px;
+}
+
+.project-technologies span {
+    padding: 6px 10px;
+
+    color: var(--color-text-muted);
+    font-size: 0.7rem;
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 3px;
+}
+
+.project-link {
+    margin-top: auto;
+
+    color: var(--color-accent);
+    font-size: 0.85rem;
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+.project-link:hover {
+    color: var(--color-text);
+}
